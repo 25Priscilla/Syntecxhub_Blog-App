@@ -1,0 +1,32 @@
+.home {
+  padding: 40px;
+  background: #f4f6ff;
+  min-height: 100vh;
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h2 {
+  color: #5a67d8;
+}
+
+.card span {
+  color: gray;
+  font-size: 14px;
+}
